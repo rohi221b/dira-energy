@@ -1,6 +1,10 @@
 # Build investors and technical partners page
 
-Status: ready-for-agent
+Status: resolved
+
+## Comments
+
+Implemented from the approved investor and technical-partner design.
 
 ## Goal
 
