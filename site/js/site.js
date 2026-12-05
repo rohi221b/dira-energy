@@ -1,6 +1,6 @@
 const page = document.body.dataset.page || '';
-const isNestedPage = window.location.pathname !== '/' && !window.location.pathname.endsWith('/index.html');
-const root = isNestedPage ? '../' : '';
+const pathSegments = window.location.pathname.split('/').filter(Boolean).filter(segment => segment !== 'index.html');
+const root = '../'.repeat(pathSegments.length);
 const links = [['home', 'Home', ''], ['about', 'About Us', 'about/'], ['business', 'Our Business', 'business/'], ['urban-waste', 'Urban Waste', 'urban-waste/'], ['projects', 'Projects', 'projects/'], ['partners', 'Partners', 'partners/'], ['insights', 'Insights', 'insights/'], ['careers', 'Careers', 'careers/'], ['contact', 'Contact', 'contact/']];
 const link = ([id, label, path]) => `<a${page === id ? ' aria-current="page"' : ''} href="${root}${path}">${label}</a>`;
 const header = document.querySelector('[data-site-header]');
