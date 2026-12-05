@@ -1,6 +1,10 @@
 # Add approved company business and urban waste content
 
-Status: ready-for-agent
+Status: resolved
+
+## Comments
+
+Implemented in the current working tree from the approved source material.
 
 ## Goal
 
