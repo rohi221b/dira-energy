@@ -1,6 +1,10 @@
 # Wire page links and contact actions
 
-Status: ready-for-agent
+Status: resolved
+
+## Comments
+
+Audited and wired all former one-page anchors to their dedicated routes. Phone and email actions remain direct `tel:` and `mailto:` links.
 
 ## Goal
 

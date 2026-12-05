@@ -14,3 +14,16 @@ toggle?.addEventListener('click', () => {
   toggle.setAttribute('aria-expanded', String(open));
 });
 document.querySelectorAll('.main-nav a').forEach((link) => link.addEventListener('click', () => nav.classList.remove('open')));
+
+const homeRouteLinks = {
+  '#about': 'about/',
+  '#business': 'business/',
+  '#urban': 'urban-waste/',
+  '#careers': 'careers/',
+  '#insights': 'insights/',
+  '#contact': 'contact/',
+};
+document.querySelectorAll('a[href]').forEach((anchor) => {
+  const destination = homeRouteLinks[anchor.getAttribute('href')];
+  if (destination) anchor.setAttribute('href', `${root}${destination}`);
+});
