@@ -1,6 +1,10 @@
 # Refresh visual assets and mobile experience
 
-Status: ready-for-agent
+Status: resolved
+
+## Comments
+
+Removed the mobile-only rule that hid FOM/Bio-Fertilizer. The supplied source consists of page-design references, not standalone high-resolution image assets, so current approved site imagery is retained pending owner-provided assets.
 
 ## Goal
 
