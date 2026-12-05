@@ -1,6 +1,10 @@
 # Build careers insights and contact pages
 
-Status: ready-for-agent
+Status: resolved
+
+## Comments
+
+Implemented Careers, News & Insights, and Contact pages. The enquiry form has been removed.
 
 ## Goal
 
