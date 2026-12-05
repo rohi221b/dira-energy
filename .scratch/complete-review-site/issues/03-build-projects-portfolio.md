@@ -1,6 +1,10 @@
 # Build projects portfolio
 
-Status: ready-for-agent
+Status: resolved
+
+## Comments
+
+Implemented from the approved project-design source.
 
 ## Goal
 
